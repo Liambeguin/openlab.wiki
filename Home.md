@@ -1,6 +1,6 @@
 # Home
 
-![Dronolab](doc/dronolab_logo.png)
+![Dronolab](wiki/logo.png)
 
 __Dronolab__ is an expanding student club of the *École de technologie 
 supérieure* (ETS) located in downtown Montreal. The mission of the student 
