@@ -18,15 +18,15 @@ please refer to their [wiki](https://github.com/hikob/openlab/wiki).
 
 ---
 #1. Installation
-* [Linux](installki/.md)
+* [Linux](wiki/install)
 * [Windows](https://github.com/hikob/openlab/wiki/Installation-Notes-for-Windows-Users)
 
 
-#2. [First steps](wiki/first_steps.md)
+#2. [First steps](wiki/first_steps)
 
 #3. Platforms	 
-* [Behemoth](wiki/behemoth.md)
-* [Boreas](wiki/boreas.md)
+* [Behemoth](wiki/behemoth)
+* [Boreas](wiki/boreas)
 
 #4. Others
 * [[DATASHEET] - STM32F4-Discovery board](wiki/files/STM32F4discovery-datasheet.pdf)
