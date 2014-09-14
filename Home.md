@@ -24,9 +24,9 @@ please refer to their [wiki](https://github.com/hikob/openlab/wiki).
 
 #2. [First steps](wiki/first_steps)
 
-#3. Platforms	 
-* [Behemoth](wiki/behemoth)
+#3. Platforms
 * [Boreas](wiki/boreas)
+* [Behemoth](wiki/behemoth)
 
 #4. Others
 * [[DATASHEET] - STM32F4-Discovery board](wiki/files/STM32F4discovery-datasheet.pdf)
