@@ -74,13 +74,13 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```		
 		
-	If you get:
+If you get:
 
-		arm-none-eabi-gcc: No such file or directory
+	arm-none-eabi-gcc: No such file or directory
 
-	You need to install the 32-Bit libraries are missing:
+You need to install the 32-Bit libraries are missing:
 	
-		sudo apt-get install ia32-libs
+	sudo apt-get install ia32-libs
 		
 ### OpenOCD interface test
 
