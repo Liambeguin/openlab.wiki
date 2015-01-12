@@ -20,7 +20,8 @@ sudo apt-get install build-essential git cmake make openocd arm-none-eabi-gcc
 __Fedora__
 
 ```bash
-sudo yum -y install git cmake make openocd arm-none-eabi-gcc-cs
+sudo yum -y groupinstall "Development Tools" "Development Libraries"
+sudo yum -y install git cmake make openocd arm-none-eabi-gcc-cs gcc-c++
 ```
 
 __Optionals__
