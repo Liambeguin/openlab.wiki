@@ -142,3 +142,25 @@ if you still don't have the good interfaces maybe the **Downloading and
 Installing OpenOCD** section of this 
 [tutorial](http://hertaville.com/2013/09/02/stm32f0discovery-part-1-linux/) 
 may help... (a bit outdated... )
+
+### openOCD and non-root users
+
+If you have to sudo to run `make reset`, check the permissions on /dev/ttyUSB* 
+
+	$ ls -l /dev/ttyU*
+	crw-rw-r-- 1 root dialout 188, 0 Mar 18 21:55 /dev/ttyUSB0
+	crw-rw-r-- 1 root dialout 188, 1 Mar 18 21:55 /dev/ttyUSB1
+
+On fedora, you have to make sure group ownership is set to **dialout** (could be _devplug_ in Ubuntu). If this is not the case, you have to install a new udev rule and reboot. 
+the rule should be in the tools/ folder of the repo. 
+
+**Fedora**
+
+	$ cp tools/99-openocd.rules /etc/udev/rules.d/
+	$ reboot
+
+**Ubuntu**
+
+	$ cp tools/99-openocd.rules_ubuntu /etc/udev/rules.d/
+	$ reboot
+
